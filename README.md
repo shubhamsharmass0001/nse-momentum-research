@@ -100,6 +100,194 @@ is present:
 - **Mechanics tests.** Rank buffer, cost = turnover × bps, weight drift, regime-to-cash,
   reproducible random portfolios, beta/alpha recovery.
 
+## System design
+
+### High-level design (HLD)
+
+```mermaid
+flowchart LR
+    subgraph Sources["External Data Sources"]
+        NSE["NSE Archives (NIFTY 500, Total Market 750, Microcap 250, EQUITY_L.csv)"]
+        YF["Yahoo Finance (yfinance Close/Volume, get_shares_full, ^CRSLDX)"]
+    end
+
+    subgraph Cache["Ingestion & Persistent Cache (data/)"]
+        FD["scripts/fetch_data.py : momentum/data.py"]
+        STORE["pool.csv, close.pkl, volume.pkl, shares.pkl, benchmark.pkl, chunks/c_*.pkl"]
+    end
+
+    subgraph Engine["Core Research & Backtest Engine (momentum/)"]
+        CFG["config.py (Rules, PortfolioSpec, Backtest, 30 bps Costs)"]
+        UNIV["universe.py (Point-in-time Market Cap + ADV Fallback)"]
+        SCR["screen.py (Factors: 6m/12m Vol-Adjusted Z-Score + 5 Filters)"]
+        BT["backtest.py (Regime Filter, Rank Buffer, Drift, Costs, 200x MC Null)"]
+        MET["metrics.py (CAGR, Sharpe, Sortino, MDD, CAPM Beta/Alpha)"]
+    end
+
+    subgraph Outputs["Orchestration & Publishing (scripts/, docs/)"]
+        RUN["scripts/run_backtest.py : results.json + CSVs"]
+        REP["scripts/make_report.py + charts.py : REPORT.md + docs/charts/*.png"]
+        DAY["scripts/update_daily.py : live_screen refresh"]
+        SITE["scripts/build_site.py + _template.html : docs/index.html (Pages)"]
+        CLI["scripts/screen.py : CLI Top-N Table"]
+    end
+
+    subgraph CI["Automation (.github/workflows/)"]
+        GH_DAY["daily.yml (Mon-Fri 18:15 IST cron : fetch, update_daily, build_site, push)"]
+        GH_TEST["tests.yml (push/PR : pytest no-lookahead & mechanics)"]
+    end
+
+    NSE --> FD
+    YF --> FD
+    FD --> STORE
+    STORE --> UNIV
+    STORE --> SCR
+    CFG --> SCR
+    CFG --> BT
+    UNIV --> BT
+    SCR --> BT
+    BT --> MET
+
+    MET --> RUN
+    RUN --> REP
+    RUN --> SITE
+    STORE --> DAY
+    DAY --> SITE
+    STORE --> CLI
+
+    GH_DAY -.-> FD
+    GH_DAY -.-> DAY
+    GH_DAY -.-> SITE
+    GH_TEST -.-> Engine
+```
+
+### Low-level design (LLD)
+
+#### 1. Factor computation & monthly rebalance execution loop
+
+```mermaid
+flowchart TD
+    A["Load Cached Panels: close, volume, shares, bench"] --> B["drop_sparse_days(close): drop rows where count < 0.5 * trailing 10d max"]
+    B --> C["Factors.__init__: daily_ret, vol(252d), mom[126,252] = px(t-21)/px(t-L)-1"]
+    C --> D["components[L] = mom[L] / safe_vol; sma(200), max_move(252), turnover_cr(20), adv_cr(252), bars"]
+    A --> E["market_cap_panel(close, shares): close * ffill(shares)"]
+    A --> F["market_regime(bench, 200): bench > SMA_200"]
+
+    D --> G["Loop each rebalance date d_i in rebalance_dates(ME)"]
+    E --> G
+    F --> G
+
+    G --> H{"risk_on(regime, d_i)?"}
+    H -- "False (below 200d SMA)" --> I["picks = [] (100% cash, 0 return)"]
+    H -- "True" --> J["universe = members_on(mcap, d_i, top_n=500, fallback=adv_cr[d_i])"]
+    J --> K["eligible(d_i): px > 10, px > sma200, max_move <= 15%, turnover > 5Cr, bars >= 300"]
+    K --> L["score_on(d_i): mean cross-sectional z-score of 6m/vol and 12m/vol"]
+    L --> M["select_with_buffer(ranked, held_weights.index, n_hold=25, buffer_rank=40)"]
+
+    I --> N["Target weights = 1/N (or empty); turn = sum(abs(target - drifted_weights))"]
+    M --> N
+    N --> O["Deduct cost: eq *= (1 - turn * cost_bps / 10000)"]
+    O --> P["Daily mark-to-market d_i to d_i+1: rel = (seg / seg.iloc[0]).ffill()"]
+    P --> Q["Update drifted weights = (target * rel[-1]) / sum; log trades & holdings"]
+    Q --> G
+```
+
+#### 2. Module interfaces & configuration schema
+
+```mermaid
+classDiagram
+    class Rules {
+        +tuple lookbacks
+        +int skip_days
+        +int vol_days
+        +bool vol_adjust
+        +int sma_days
+        +float max_daily_move
+        +float min_turnover_cr
+        +float min_price
+        +int min_history_days
+        +float stop_loss_pct
+    }
+
+    class PortfolioSpec {
+        +int n_hold
+        +str rebalance
+        +str weighting
+        +float cost_bps
+        +int universe_top_n
+        +int buffer_rank
+        +bool regime_filter
+        +int regime_sma_days
+    }
+
+    class Backtest {
+        +str price_start
+        +str start
+        +str oos_start
+        +str end
+        +int n_random_portfolios
+        +int n_random_split
+        +int seed
+    }
+
+    class Factors {
+        +DataFrame close
+        +DataFrame vol
+        +dict mom
+        +dict components
+        +DataFrame sma
+        +DataFrame max_move
+        +DataFrame turnover_cr
+        +DataFrame adv_cr
+        +DataFrame bars
+        +eligible(date) Series
+        +score_on(date, names) Series
+        +rank_on(date, universe, n) DataFrame
+    }
+
+    class DataModule {
+        +build_pool(force) DataFrame
+        +load_prices(tickers, force, refresh_tail) tuple
+        +load_shares(tickers, force, workers) DataFrame
+        +load_benchmark(force) Series
+    }
+
+    class UniverseModule {
+        +market_cap_panel(close, shares) DataFrame
+        +members_on(mcap, date, top_n, fallback) Index
+        +membership_history(mcap, dates, top_n) dict
+        +churn_report(history) DataFrame
+    }
+
+    class BacktestModule {
+        +rebalance_dates(index, start, end, freq) list
+        +market_regime(bench, sma_days) Series
+        +risk_on(regime, date) bool
+        +select_with_buffer(ranked, held, n_hold, buffer_rank) list
+        +run(factors, mcap, start, end, spec, selector, bench) dict
+        +random_selector(seed) Callable
+    }
+
+    class MetricsModule {
+        +cagr(curve) float
+        +drawdown(curve) Series
+        +beta_alpha(curve, bench, rf) tuple
+        +summarise(curve, label, bench) dict
+        +yearly_returns(curve) Series
+        +rolling_cagr(curve, window_years) Series
+        +percentile_vs(val, null_dist) float
+    }
+
+    Rules --> Factors : configures
+    DataModule --> UniverseModule : close, shares
+    DataModule --> Factors : close, volume
+    PortfolioSpec --> BacktestModule : configures
+    Backtest --> BacktestModule : window & MC null
+    UniverseModule --> BacktestModule : point-in-time members
+    Factors --> BacktestModule : scores & filters
+    BacktestModule --> MetricsModule : daily equity curve
+```
+
 ## Layout
 
 ```
