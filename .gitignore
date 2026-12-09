@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.venv/
+logs/
+data/chunks/
+data/*.pkl
+.pytest_cache/
