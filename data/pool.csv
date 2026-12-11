@@ -872,6 +872,7 @@ HEADSUP,Heads UP Ventures Limited,Unclassified,INE759V01019,False,False,False,HE
 HEALTHX,Health X Platform Limited,Unclassified,INE019J01013,False,False,False,HEALTHX.NS,05-OCT-2010
 HECPROJECT,HEC Infra Projects Limited,Unclassified,INE558R01013,False,False,False,HECPROJECT.NS,30-DEC-2021
 HEGAM,HEG Advanced Materials Ltd.,Capital Goods,INE545A01024,True,True,False,HEGAM.NS,
+HEGRAPHITE,HEG Limited,Unclassified,INE0Y9J01020,False,False,False,HEGRAPHITE.NS,27-NOV-2026
 HEIDELBERG,HeidelbergCement India Limited,Unclassified,INE578A01017,False,False,False,HEIDELBERG.NS,15-MAR-1995
 HEMIPROP,Hemisphere Properties India Limited,Unclassified,INE0AJG01018,False,False,False,HEMIPROP.NS,22-OCT-2020
 HERANBA,Heranba Industries Limited,Unclassified,INE694N01015,False,False,False,HERANBA.NS,05-MAR-2021
@@ -897,7 +898,6 @@ HINDCOPPER,Hindustan Copper Ltd.,Metals & Mining,INE531E01026,True,True,False,HI
 HINDOILEXP,Hindustan Oil Exploration Company Limited,Unclassified,INE345A01011,False,False,False,HINDOILEXP.NS,23-SEP-2003
 HINDPETRO,Hindustan Petroleum Corporation Ltd.,Oil Gas & Consumable Fuels,INE094A01015,True,True,False,HINDPETRO.NS,
 HINDUNILVR,Hindustan Unilever Ltd.,Fast Moving Consumer Goods,INE030A01027,True,True,False,HINDUNILVR.NS,
-HINDWAREAP,Hindware Home Innovation Limited,Unclassified,INE05AN01011,False,False,False,HINDWAREAP.NS,26-DEC-2019
 HINDZINC,Hindustan Zinc Ltd.,Metals & Mining,INE267A01025,True,True,False,HINDZINC.NS,
 HIRECT,Hirect Limited,Unclassified,INE835D01023,False,False,False,HIRECT.NS,26-DEC-2006
 HISARMETAL,Hisar Metal Industries Limited,Unclassified,INE598C01011,False,False,False,HISARMETAL.NS,05-JAN-2017
@@ -1003,6 +1003,7 @@ INOXINDIA,INOX India Ltd.,Capital Goods,INE616N01034,True,True,False,INOXINDIA.N
 INOXWIND,Inox Wind Ltd.,Capital Goods,INE066P01011,True,True,False,INOXWIND.NS,
 INSECTICID,Insecticides (India) Limited,Unclassified,INE070I01018,False,False,False,INSECTICID.NS,30-MAY-2007
 INSPIRISYS,Inspirisys Solutions Limited,Unclassified,INE020G01017,False,False,False,INSPIRISYS.NS,30-OCT-2006
+INTEGRIS,Integris Medtech Limited,Unclassified,INE05GT01023,False,False,False,INTEGRIS.NS,11-DEC-2026
 INTELLECT,Intellect Design Arena Ltd.,Information Technology,INE306R01017,True,True,False,INTELLECT.NS,
 INTENTECH,Intense Technologies Limited,Unclassified,INE781A01025,False,False,False,INTENTECH.NS,23-MAR-2017
 INTERARCH,Interarch Building Solutions Limited,Unclassified,INE00M901026,False,False,False,INTERARCH.NS,26-AUG-2024
@@ -1375,7 +1376,6 @@ MITTAL,Mittal Life Style Limited,Unclassified,INE997Y01027,False,False,False,MIT
 MKEXIM,M.K. Exim (India) Limited,Unclassified,INE227F01010,False,False,False,MKEXIM.NS,17-AUG-2026
 MKJEWELS,M. K. Sons Fine Jewels Limited,Unclassified,INE2IXO01012,False,False,False,MKJEWELS.NS,04-NOV-2026
 MKPL,M K Proteins Limited,Unclassified,INE964W01021,False,False,False,MKPL.NS,13-JUN-2023
-MLKFOOD,Milkfood Limited,Unclassified,INE588G01021,False,False,False,MLKFOOD.NS,17-AUG-2026
 MMFL,MM Forgings Limited,Unclassified,INE227C01017,False,False,False,MMFL.NS,20-DEC-2006
 MMP,MMP Industries Limited,Unclassified,INE511Y01018,False,False,False,MMP.NS,09-JAN-2020
 MMTC,MMTC Ltd.,Services,INE123F01029,True,True,False,MMTC.NS,
@@ -1487,7 +1487,6 @@ NILASPACES,Nila Spaces Limited,Unclassified,INE00S901012,False,False,False,NILAS
 NILE,Nile Limited,Unclassified,INE445D01013,False,False,False,NILE.NS,20-APR-2026
 NILKAMAL,Nilkamal Limited,Unclassified,INE310A01015,False,False,False,NILKAMAL.NS,01-NOV-1995
 NIMBSPROJ,Nimbus Projects Limited,Unclassified,INE875B01015,False,False,False,NIMBSPROJ.NS,06-APR-2026
-NINSYS,NINtec Systems Limited,Unclassified,INE395U01014,False,False,False,NINSYS.NS,21-FEB-2023
 NIPPOBATRY,Indo-National Limited,Unclassified,INE567A01028,False,False,False,NIPPOBATRY.NS,06-OCT-1999
 NIRAJ,Niraj Cement Structurals Limited,Unclassified,INE368I01016,False,False,False,NIRAJ.NS,01-OCT-2020
 NIRAJISPAT,Niraj Ispat Industries Limited,Unclassified,INE326T01011,False,False,False,NIRAJISPAT.NS,27-OCT-2016
@@ -1736,7 +1735,6 @@ RANEHOLDIN,Rane Holdings Limited,Unclassified,INE384A01010,False,False,False,RAN
 RATEGAIN,Rategain Travel Technologies Ltd.,Information Technology,INE0CLI01024,False,True,True,RATEGAIN.NS,
 RATNAMANI,Ratnamani Metals & Tubes Ltd.,Capital Goods,INE703B01027,False,True,True,RATNAMANI.NS,
 RATNAVEER,Ratnaveer Precision Engineering Limited,Unclassified,INE05CZ01011,False,False,False,RATNAVEER.NS,11-SEP-2023
-RAYMOND,Raymond Limited,Unclassified,INE301A01014,False,False,False,RAYMOND.NS,18-OCT-1995
 RAYMONDLSL,Raymond Lifestyle Ltd.,Textiles,INE02ID01020,False,True,True,RAYMONDLSL.NS,
 RAYMONDREL,Raymond Realty Limited,Unclassified,INE1SY401010,False,False,False,RAYMONDREL.NS,01-JUL-2025
 RBA,Restaurant Brands Asia Ltd.,Consumer Services,INE07T201019,False,True,True,RBA.NS,
@@ -2203,6 +2201,7 @@ TIRUPATIFL,Tirupati Forge Limited,Unclassified,INE319Y01024,False,False,False,TI
 TITAGARH,Titagarh Rail Systems Ltd.,Capital Goods,INE615H01020,True,True,False,TITAGARH.NS,
 TITAN,Titan Company Ltd.,Consumer Durables,INE280A01028,True,True,False,TITAN.NS,
 TMB,Tamilnad Mercantile Bank Ltd.,Financial Services,INE668A01016,False,True,True,TMB.NS,
+TMCINDIA,TMC Transformers (India) Limited,Unclassified,INE1EKW01013,False,False,False,TMCINDIA.NS,11-DEC-2026
 TMCV,Tata Motors Ltd.,Capital Goods,INE1TAE01010,True,True,False,TMCV.NS,
 TMPV,Tata Motors Passenger Vehicles Ltd.,Automobile and Auto Components,INE155A01022,True,True,False,TMPV.NS,
 TNPETRO,Tamilnadu PetroProducts Limited,Unclassified,INE148A01019,False,False,False,TNPETRO.NS,27-OCT-1999
@@ -2220,6 +2219,7 @@ TRANSCOR,Transcorp International Limited,Unclassified,INE330E01023,False,False,F
 TRANSPEK,Transpek Industry Limited,Unclassified,INE687A01016,False,False,False,TRANSPEK.NS,20-APR-2026
 TRANSRAILL,Transrail Lighting Ltd.,Capital Goods,INE454P01035,False,True,True,TRANSRAILL.NS,
 TRAVELFOOD,Travel Food Services Limited,Unclassified,INE103V01028,False,False,False,TRAVELFOOD.NS,14-JUL-2025
+TRAVELPLUS,Travelstack Tech Limited,Unclassified,INE077301021,False,False,False,TRAVELPLUS.NS,11-DEC-2026
 TREEHOUSE,Tree House Education & Accessories Limited,Unclassified,INE040M01013,False,False,False,TREEHOUSE.NS,26-AUG-2011
 TREJHARA,TREJHARA SOLUTIONS LIMITED,Unclassified,INE00CA01015,False,False,False,TREJHARA.NS,28-DEC-2018
 TREL,Transindia Real Estate Limited,Unclassified,INE0O3901029,False,False,False,TREL.NS,10-AUG-2023
