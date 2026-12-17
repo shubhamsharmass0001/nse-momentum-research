@@ -328,7 +328,6 @@ BHARATWIRE,Bharat Wire Ropes Limited,Unclassified,INE316L01019,False,False,False
 BHARTIARTL,Bharti Airtel Ltd.,Telecommunication,INE397D01024,True,True,False,BHARTIARTL.NS,
 BHARTIHEXA,Bharti Hexacom Ltd.,Telecommunication,INE343G01021,True,True,False,BHARTIHEXA.NS,
 BHEL,Bharat Heavy Electricals Ltd.,Capital Goods,INE257A01026,True,True,False,BHEL.NS,
-BI,Bilcare Limited,Unclassified,INE986A01012,False,False,False,BI.NS,20-APR-2026
 BIGBLOC,Bigbloc Construction Limited,Unclassified,INE412U01025,False,False,False,BIGBLOC.NS,02-SEP-2016
 BIKAJI,Bikaji Foods International Limited,Unclassified,INE00E101023,False,False,False,BIKAJI.NS,16-NOV-2022
 BIL,Bhartiya International Limited,Unclassified,INE828A01016,False,False,False,BIL.NS,12-APR-2000
@@ -693,6 +692,7 @@ FEDDERSHOL,Fedders Holding Limited,Unclassified,INE417D01020,False,False,False,F
 FEDERALBNK,Federal Bank Ltd.,Financial Services,INE171A01029,True,True,False,FEDERALBNK.NS,
 FEDFINA,Fedbank Financial Services Ltd.,Financial Services,INE007N01010,False,True,True,FEDFINA.NS,
 FERMENTA,Fermenta Biotech Limited,Unclassified,INE225B01021,False,False,False,FERMENTA.NS,04-AUG-2026
+FIBE,Social Worth Technologies Limited,Unclassified,INE563X01029,False,False,False,FIBE.NS,17-DEC-2026
 FIBERWEB,Fiberweb (India) Limited,Unclassified,INE296C01020,False,False,False,FIBERWEB.NS,16-FEB-2022
 FIEMIND,Fiem Industries Ltd,Automobile and Auto Components,INE737H01014,False,True,True,FIEMIND.NS,
 FILATEX,Filatex India Limited,Unclassified,INE816B01035,False,False,False,FILATEX.NS,29-AUG-2011
@@ -1203,6 +1203,7 @@ KRIDHANINF,Kridhan Infra Limited,Unclassified,INE524L01026,False,False,False,KRI
 KRISHANA,Krishana Phoschem Limited,Unclassified,INE506W01020,False,False,False,KRISHANA.NS,22-AUG-2019
 KRISHIVAL,Krishival Foods Limited,Unclassified,INE0GGO01015,False,False,False,KRISHIVAL.NS,20-JUN-2025
 KRISHNADEF,Krishna Defence And Allied Industries Limited,Unclassified,INE0J5601015,False,False,False,KRISHNADEF.NS,30-DEC-2025
+KRISHNAGVK,KRISHNA GVK LUXURY HOTELS LIMITED,Unclassified,INE586B01026,False,False,False,KRISHNAGVK.NS,20-DEC-2000
 KRITI,Kriti Industries (India) Limited,Unclassified,INE479D01038,False,False,False,KRITI.NS,01-NOV-2021
 KRITIKA,Kritika Wires Limited,Unclassified,INE00Z501029,False,False,False,KRITIKA.NS,04-MAY-2022
 KRITINUT,Kriti Nutrients Limited,Unclassified,INE798K01010,False,False,False,KRITINUT.NS,07-OCT-2022
@@ -1224,6 +1225,7 @@ KWIL,Kwality Wall's (India) Ltd.,Fast Moving Consumer Goods,INE2KCE01013,False,T
 LAGNAM,Lagnam Spintex Limited,Unclassified,INE548Z01017,False,False,False,LAGNAM.NS,30-SEP-2021
 LAHOTIOV,Lahoti Overseas Limited,Unclassified,INE515C01023,False,False,False,LAHOTIOV.NS,20-APR-2026
 LAKSHMIMIL,Lakshmi Mills Company Limited,Unclassified,INE938C01019,False,False,False,LAKSHMIMIL.NS,17-AUG-2026
+LALBABA,Lalbaba Engineering Limited,Unclassified,INE1EEP01028,False,False,False,LALBABA.NS,17-DEC-2026
 LALITHAA,Lalithaa Jewellery Mart Limited,Unclassified,INE0K9O01026,False,False,False,LALITHAA.NS,24-AUG-2026
 LALPATHLAB,Dr. Lal Path Labs Ltd.,Healthcare,INE600L01024,True,True,False,LALPATHLAB.NS,
 LAMBODHARA,Lambodhara Textiles Limited,Unclassified,INE112F01022,False,False,False,LAMBODHARA.NS,04-FEB-2015
@@ -2139,7 +2141,6 @@ SYRMA,Syrma SGS Technology Ltd.,Capital Goods,INE0DYJ01015,True,True,False,SYRMA
 SYSTMTXC,Systematix Corporate Services Limited,Unclassified,INE356B01024,False,False,False,SYSTMTXC.NS,06-OCT-2025
 TAALTECH,Taal Tech Limited,Unclassified,INE524T01029,False,False,False,TAALTECH.NS,20-APR-2026
 TAINWALCHM,Tainwala Chemical and Plastic (I) Limited,Unclassified,INE123C01018,False,False,False,TAINWALCHM.NS,27-JUL-1995
-TAJGVK,Taj GVK Hotels & Resorts Limited,Unclassified,INE586B01026,False,False,False,TAJGVK.NS,20-DEC-2000
 TALBROAUTO,Talbros Automotive Components Limited,Unclassified,INE187D01029,False,False,False,TALBROAUTO.NS,29-SEP-2006
 TAMBOLIIN,Tamboli Industries Limited,Unclassified,INE864J01012,False,False,False,TAMBOLIIN.NS,20-APR-2026
 TANAA,Taneja Aerospace & Aviation Limited,Unclassified,INE692C01020,False,False,False,TANAA.NS,17-AUG-2026
