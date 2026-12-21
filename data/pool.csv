@@ -30,6 +30,7 @@ ABDL,Allied Blenders and Distillers Ltd.,Fast Moving Consumer Goods,INE552Z01027
 ABFRL,Aditya Birla Fashion and Retail Ltd.,Consumer Services,INE647O01011,False,True,True,ABFRL.NS,
 ABINFRA,A B Infrabuild Limited,Unclassified,INE00YB01025,False,False,False,ABINFRA.NS,08-NOV-2024
 ABLBL,Aditya Birla Lifestyle Brands Ltd.,Consumer Services,INE14LE01019,False,True,True,ABLBL.NS,
+ABMINTLLTD,ABM International Limited,Unclassified,INE251C01025,False,False,False,ABMINTLLTD.NS,09-SEP-2021
 ABMKNO,ABM Knowledgeware Limited,Unclassified,INE850B01026,False,False,False,ABMKNO.NS,20-APR-2026
 ABREL,Aditya Birla Real Estate Ltd.,Realty,INE055A01016,True,True,False,ABREL.NS,
 ABSLAMC,Aditya Birla Sun Life AMC Ltd.,Financial Services,INE404A01024,True,True,False,ABSLAMC.NS,
@@ -68,7 +69,6 @@ AEPL,Artemis Electricals and Projects Limited,Unclassified,INE757T01025,False,Fa
 AEQUS,Aequs Ltd.,Capital Goods,INE947N01017,False,True,True,AEQUS.NS,
 AEROENTER,Aeroflex Enterprises Limited,Unclassified,INE065D01027,False,False,False,AEROENTER.NS,21-NOV-2022
 AEROFLEX,Aeroflex Industries Ltd.,Capital Goods,INE024001021,False,True,True,AEROFLEX.NS,
-AERONEU,Aeroflex Neu Limited,Unclassified,INE035801013,False,False,False,AERONEU.NS,12-JAN-2023
 AEROPLANE,Amir Chand Jagdish Kumar (Exports) Limited,Unclassified,INE05TO01019,False,False,False,AEROPLANE.NS,02-APR-2026
 AETHER,Aether Industries Ltd.,Chemicals,INE0BWX01014,True,True,False,AETHER.NS,
 AFCONS,Afcons Infrastructure Ltd.,Construction,INE101I01011,True,True,False,AFCONS.NS,
@@ -126,6 +126,7 @@ AMBER,Amber Enterprises India Ltd.,Consumer Durables,INE371P01015,True,True,Fals
 AMBICAAGAR,Ambica Agarbathies & Aroma industries Limited,Unclassified,INE792B01012,False,False,False,AMBICAAGAR.NS,29-JUN-2004
 AMBIKCO,Ambika Cotton Mills Limited,Unclassified,INE540G01014,False,False,False,AMBIKCO.NS,29-JAN-2008
 AMBUJACEM,Ambuja Cements Ltd.,Construction Materials,INE079A01024,True,True,False,AMBUJACEM.NS,
+AMDIND,AMD Industries Limited,Unclassified,INE005I01014,False,False,False,AMDIND.NS,19-MAR-2007
 AMJLAND,Amj Land Holdings Limited,Unclassified,INE606A01024,False,False,False,AMJLAND.NS,08-FEB-1995
 AMNPLST,Amines & Plasticizers Limited,Unclassified,INE275D01022,False,False,False,AMNPLST.NS,10-NOV-2023
 AMRUTANJAN,Amrutanjan Health Care Limited,Unclassified,INE098F01031,False,False,False,AMRUTANJAN.NS,02-JAN-2015
@@ -136,6 +137,7 @@ ANDHRSUGAR,The Andhra Sugars Limited,Unclassified,INE715B01021,False,False,False
 ANDREWYU,Andrew Yule & Company Limited,Unclassified,INE449C01025,False,False,False,ANDREWYU.NS,17-AUG-2026
 ANGELONE,Angel One Ltd.,Financial Services,INE732I01021,True,True,False,ANGELONE.NS,
 ANIKINDS,Anik Industries Limited,Unclassified,INE087B01017,False,False,False,ANIKINDS.NS,21-MAY-2008
+ANMOL,Anmol India Limited,Unclassified,INE02AR01019,False,False,False,ANMOL.NS,04-JUN-2021
 ANNAPURNA,Annapurna Swadisht Limited,Unclassified,INE0MGM01017,False,False,False,ANNAPURNA.NS,12-AUG-2026
 ANNU,Annu Projects Limited,Unclassified,INE103001017,False,False,False,ANNU.NS,02-SEP-2026
 ANSALBU,Ansal Buildwell Limited,Unclassified,INE030C01015,False,False,False,ANSALBU.NS,17-AUG-2026
@@ -431,6 +433,7 @@ CENTURYPLY,Century Plyboards (India) Limited,Unclassified,INE348B01021,False,Fal
 CERA,Cera Sanitaryware Ltd,Consumer Durables,INE739E01017,False,True,True,CERA.NS,
 CESC,CESC Ltd.,Power,INE486A01021,True,True,False,CESC.NS,
 CEWATER,Concord Enviro Systems Limited,Unclassified,INE037Z01029,False,False,False,CEWATER.NS,27-DEC-2024
+CFEL,Confidence Futuristic Energetech Limited,Unclassified,INE700F01024,False,False,False,CFEL.NS,17-AUG-2026
 CGCL,Capri Global Capital Ltd.,Financial Services,INE180C01042,True,True,False,CGCL.NS,
 CGPOWER,CG Power and Industrial Solutions Ltd.,Capital Goods,INE067A01029,True,True,False,CGPOWER.NS,
 CGVAK,CG Vak Software & Exports Limited,Unclassified,INE084D01010,False,False,False,CGVAK.NS,17-AUG-2026
@@ -537,6 +540,7 @@ DDEVPLSTIK,Ddev Plastiks Industries Limited,Unclassified,INE0HR601026,False,Fals
 DECCANCE,Deccan Cements Limited,Unclassified,INE583C01021,False,False,False,DECCANCE.NS,02-AUG-2007
 DECNGOLD,Deccan Gold Mines Limited,Unclassified,INE945F01025,False,False,False,DECNGOLD.NS,20-APR-2026
 DEEDEV,DEE Development Engineers Limited,Unclassified,INE841L01016,False,False,False,DEEDEV.NS,26-JUN-2024
+DEEP,Deep Polymers Limited,Unclassified,INE00IY01012,False,False,False,DEEP.NS,17-AUG-2026
 DEEPA,Deepa Jewellers Limited,Unclassified,INE1M2N01020,False,False,False,DEEPA.NS,08-SEP-2026
 DEEPAKFERT,Deepak Fertilisers & Petrochemicals Corp. Ltd.,Chemicals,INE501A01019,True,True,False,DEEPAKFERT.NS,
 DEEPAKNTR,Deepak Nitrite Ltd.,Chemicals,INE288B01029,True,True,False,DEEPAKNTR.NS,
@@ -812,11 +816,13 @@ GPIL,Godawari Power & Ispat Ltd.,Capital Goods,INE177H01039,True,True,False,GPIL
 GPPL,Gujarat Pipavav Port Ltd.,Services,INE517F01014,False,True,True,GPPL.NS,
 GPTHEALTH,GPT Healthcare Limited,Unclassified,INE486R01017,False,False,False,GPTHEALTH.NS,29-FEB-2024
 GPTINFRA,GPT Infraprojects Limited,Unclassified,INE390G01014,False,False,False,GPTINFRA.NS,11-JUL-2016
+GRADIENTE,Gradiente Infotainment Limited,Unclassified,INE361K01017,False,False,False,GRADIENTE.NS,08-MAY-2026
 GRANDOAK,Grand Oak Canyons Distillery Limited,Unclassified,INE926B01016,False,False,False,GRANDOAK.NS,20-APR-2026
 GRANULES,Granules India Ltd.,Healthcare,INE101D01020,True,True,False,GRANULES.NS,
 GRAPHITE,Graphite India Ltd.,Capital Goods,INE371A01025,True,True,False,GRAPHITE.NS,
 GRASIM,Grasim Industries Ltd.,Construction Materials,INE047A01021,True,True,False,GRASIM.NS,
 GRAUWEIL,Grauer & Weil India Limited,Unclassified,INE266D01021,False,False,False,GRAUWEIL.NS,20-APR-2026
+GRAVISSHO,Graviss Hospitality Limited,Unclassified,INE214F01026,False,False,False,GRAVISSHO.NS,20-APR-2026
 GRAVITA,Gravita India Ltd.,Metals & Mining,INE024L01027,True,True,False,GRAVITA.NS,
 GREAVESCOT,Greaves Cotton Ltd.,Capital Goods,INE224A01026,False,True,True,GREAVESCOT.NS,
 GREENLAM,Greenlam Industries Limited,Unclassified,INE544R01021,False,False,False,GREENLAM.NS,02-MAR-2015
@@ -1219,10 +1225,12 @@ KSE,KSE Limited,Unclassified,INE953E01022,False,False,False,KSE.NS,17-AUG-2026
 KSHINTL,KSH International Limited,Unclassified,INE987S01020,False,False,False,KSHINTL.NS,23-DEC-2025
 KSL,Kalyani Steels Limited,Unclassified,INE907A01026,False,False,False,KSL.NS,19-MAY-2010
 KSOLVES,Ksolves India Limited,Unclassified,INE0D6I01023,False,False,False,KSOLVES.NS,23-SEP-2022
+KSR,KSR Footwear Limited,Unclassified,INE1SPP01016,False,False,False,KSR.NS,27-NOV-2025
 KTKBANK,Karnataka Bank Ltd.,Financial Services,INE614B01018,False,True,True,KTKBANK.NS,
 KUANTUM,Kuantum Papers Limited,Unclassified,INE529I01021,False,False,False,KUANTUM.NS,23-OCT-2019
 KUSUMGAR,Kusumgar Limited,Unclassified,INE0ISX01025,False,False,False,KUSUMGAR.NS,15-JUL-2026
 KWIL,Kwality Wall's (India) Ltd.,Fast Moving Consumer Goods,INE2KCE01013,False,True,True,KWIL.NS,
+LADDERUP,Ladderup Finance Limited,Unclassified,INE519D01015,False,False,False,LADDERUP.NS,17-AUG-2026
 LAGNAM,Lagnam Spintex Limited,Unclassified,INE548Z01017,False,False,False,LAGNAM.NS,30-SEP-2021
 LAHOTIOV,Lahoti Overseas Limited,Unclassified,INE515C01023,False,False,False,LAHOTIOV.NS,20-APR-2026
 LAKSHMIMIL,Lakshmi Mills Company Limited,Unclassified,INE938C01019,False,False,False,LAKSHMIMIL.NS,17-AUG-2026
@@ -1359,6 +1367,7 @@ MCLOUD,Magellanic Cloud Limited,Unclassified,INE613C01026,False,False,False,MCLO
 MCX,Multi Commodity Exchange of India Ltd.,Financial Services,INE745G01043,True,True,False,MCX.NS,
 MEDANTA,Global Health Ltd.,Healthcare,INE474Q01031,True,True,False,MEDANTA.NS,
 MEDIASSIST,Medi Assist Healthcare Services Limited,Unclassified,INE456Z01021,False,False,False,MEDIASSIST.NS,23-JAN-2024
+MEDICAMEQ,Medicamen Biotech Limited,Unclassified,INE646B01010,False,False,False,MEDICAMEQ.NS,27-OCT-2021
 MEDICAPQ,Medi Caps Limited,Unclassified,INE442D01010,False,False,False,MEDICAPQ.NS,17-AUG-2026
 MEDICO,Medico Remedies Limited,Unclassified,INE630Y01024,False,False,False,MEDICO.NS,26-MAY-2022
 MEDPLUS,Medplus Health Services Ltd.,Consumer Services,INE804L01022,False,True,True,MEDPLUS.NS,
@@ -1436,6 +1445,7 @@ MUFIN,Mufin Green Finance Limited,Unclassified,INE08KJ01020,False,False,False,MU
 MUFTI,Credo Brands Marketing Limited,Unclassified,INE220Q01020,False,False,False,MUFTI.NS,27-DEC-2023
 MUKANDLTD,Mukand Limited,Unclassified,INE304A01026,False,False,False,MUKANDLTD.NS,23-FEB-2004
 MUKESHB,Mukesh Babu Financial Services Limited,Unclassified,INE596B01017,False,False,False,MUKESHB.NS,17-AUG-2026
+MUKKA,Mukka Proteins Limited,Unclassified,INE0CG401037,False,False,False,MUKKA.NS,07-MAR-2024
 MUKTAARTS,Mukta Arts Limited,Unclassified,INE374B01019,False,False,False,MUKTAARTS.NS,12-SEP-2000
 MUNJALAU,Munjal Auto Industries Limited,Unclassified,INE672B01032,False,False,False,MUNJALAU.NS,19-JUL-2006
 MUNJALSHOW,Munjal Showa Limited,Unclassified,INE577A01027,False,False,False,MUNJALSHOW.NS,12-MAY-2003
@@ -1725,6 +1735,7 @@ QUICKHEAL,Quick Heal Technologies Limited,Unclassified,INE306L01010,False,False,
 RACE,Race Eco Chain Limited,Unclassified,INE084Q01012,False,False,False,RACE.NS,09-MAY-2023
 RACLGEAR,RACL Geartech Limited,Unclassified,INE704B01017,False,False,False,RACLGEAR.NS,27-NOV-2024
 RADAAN,Radaan Mediaworks India Limited,Unclassified,INE874F01027,False,False,False,RADAAN.NS,27-FEB-2003
+RADHIKAJWE,Radhika Jeweltech Limited,Unclassified,INE583V01021,False,False,False,RADHIKAJWE.NS,18-JUL-2022
 RADIANTCMS,Radiant Cash Management Services Limited,Unclassified,INE855R01021,False,False,False,RADIANTCMS.NS,04-JAN-2023
 RADICO,Radico Khaitan Ltd,Fast Moving Consumer Goods,INE944F01028,True,True,False,RADICO.NS,
 RADIOCITY,Music Broadcast Limited,Unclassified,INE919I01024,False,False,False,RADIOCITY.NS,17-MAR-2017
@@ -1937,6 +1948,7 @@ SHARDAMOTR,Sharda Motor Industries Limited,Unclassified,INE597I01028,False,False
 SHARDUL,Shardul Securities Limited,Unclassified,INE037B01020,False,False,False,SHARDUL.NS,20-APR-2026
 SHAREINDIA,Share India Securities Ltd.,Financial Services,INE932X01026,False,True,True,SHAREINDIA.NS,
 SHBAJRG,Shri Bajrang Alliance Limited,Unclassified,INE402H01015,False,False,False,SHBAJRG.NS,20-APR-2026
+SHEKHAWATI,Shekhawati Industries Limited,Unclassified,INE268L01046,False,False,False,SHEKHAWATI.NS,12-JAN-2011
 SHEMAROO,Shemaroo Entertainment Limited,Unclassified,INE363M01019,False,False,False,SHEMAROO.NS,01-OCT-2014
 SHERVANI,Shervani Industrial Syndicate Limited,Unclassified,INE011D01013,False,False,False,SHERVANI.NS,17-AUG-2026
 SHILCTECH,Shilchar Technologies Ltd.,Capital Goods,INE024F01011,False,True,True,SHILCTECH.NS,
@@ -1981,6 +1993,7 @@ SIGMAADV,SIGMA ADVANCED SYSTEMS LTD.,Capital Goods,INE933B01012,False,True,True,
 SIGNATURE,Signatureglobal (India) Ltd.,Realty,INE903U01023,True,True,False,SIGNATURE.NS,
 SIGNPOST,Signpost India Limited,Unclassified,INE0KGZ01021,False,False,False,SIGNPOST.NS,14-FEB-2024
 SIKA,Sika Interplant Systems Limited,Unclassified,INE438E01032,False,False,False,SIKA.NS,20-APR-2026
+SIKKO,Sikko Industries Limited,Unclassified,INE112X01025,False,False,False,SIKKO.NS,22-OCT-2021
 SIL,Standard Industries Limited,Unclassified,INE173A01025,False,False,False,SIL.NS,27-JAN-2004
 SILGO,Silgo Retail Limited,Unclassified,INE01II01013,False,False,False,SILGO.NS,03-MAR-2021
 SILINV,SIL Investments Limited,Unclassified,INE923A01015,False,False,False,SILINV.NS,22-MAY-1996
@@ -2178,7 +2191,6 @@ TECHM,Tech Mahindra Ltd.,Information Technology,INE669C01036,True,True,False,TEC
 TECHNOCRAF,Technocraft Ventures Limited,Unclassified,INE1D0W01018,False,False,False,TECHNOCRAF.NS,14-AUG-2026
 TECHNOE,Techno Electric & Engineering Company Ltd.,Construction,INE285K01026,True,True,False,TECHNOE.NS,
 TECHNVISN,TechNVision Ventures Limited,Unclassified,INE314H01012,False,False,False,TECHNVISN.NS,20-APR-2026
-TECILCHEM,TECIL Chemicals and Hydro Power Limited,Unclassified,INE014B01011,False,False,False,TECILCHEM.NS,06-DEC-1995
 TEGA,Tega Industries Ltd.,Capital Goods,INE011K01018,True,True,False,TEGA.NS,
 TEJASNET,Tejas Networks Ltd.,Telecommunication,INE010J01012,True,True,False,TEJASNET.NS,
 TEMBO,Tembo Global Industries Limited,Unclassified,INE869Y01028,False,False,False,TEMBO.NS,23-APR-2021
@@ -2352,7 +2364,6 @@ VINCOFE,Vintage Coffee And Beverages Limited,Unclassified,INE498Q01014,False,Fal
 VINDHYATEL,Vindhya Telelinks Limited,Unclassified,INE707A01012,False,False,False,VINDHYATEL.NS,08-FEB-1995
 VINEETLAB,Vineet Laboratories Limited,Unclassified,INE505Y01010,False,False,False,VINEETLAB.NS,15-JUN-2021
 VINNY,Vinny Overseas Limited,Unclassified,INE01KI01027,False,False,False,VINNY.NS,28-NOV-2022
-VINYLINDIA,Vinyl Chemicals (India) Limited,Unclassified,INE250B01029,False,False,False,VINYLINDIA.NS,21-JUL-2008
 VIPCLOTHNG,VIP Clothing Limited,Unclassified,INE450G01024,False,False,False,VIPCLOTHNG.NS,06-AUG-2007
 VIPIND,V.I.P. Industries Ltd.,Consumer Durables,INE054A01027,False,True,True,VIPIND.NS,
 VIPULLTD,Vipul Limited,Unclassified,INE946H01037,False,False,False,VIPULLTD.NS,23-APR-2015
