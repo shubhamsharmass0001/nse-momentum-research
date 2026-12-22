@@ -1350,6 +1350,7 @@ MASFIN,MAS Financial Services Limited,Unclassified,INE348L01012,False,False,Fals
 MASKINVEST,Mask Investments Limited,Unclassified,INE885F01015,False,False,False,MASKINVEST.NS,14-OCT-2016
 MASTEK,Mastek Ltd.,Information Technology,INE759A01021,False,True,True,MASTEK.NS,
 MASTERTR,Master Trust Limited,Unclassified,INE677D01037,False,False,False,MASTERTR.NS,12-NOV-2024
+MATANGI,Matangi Rubber Limited,Unclassified,INE1DHT01017,False,False,False,MATANGI.NS,08-DEC-2026
 MATRIMONY,Matrimony.Com Limited,Unclassified,INE866R01028,False,False,False,MATRIMONY.NS,21-SEP-2017
 MAXESTATES,Max Estates Limited,Unclassified,INE03EI01018,False,False,False,MAXESTATES.NS,30-OCT-2023
 MAXHEALTH,Max Healthcare Institute Ltd.,Healthcare,INE027H01010,True,True,False,MAXHEALTH.NS,
@@ -1629,7 +1630,6 @@ PDSL,PDS Ltd.,Textiles,INE111Q01021,False,True,True,PDSL.NS,
 PEARLPOLY,Pearl Polymers Limited,Unclassified,INE844A01013,False,False,False,PEARLPOLY.NS,11-OCT-1995
 PENIND,Pennar Industries Limited,Unclassified,INE932A01024,False,False,False,PENIND.NS,25-NOV-2010
 PENINLAND,Peninsula Land Limited,Unclassified,INE138A01028,False,False,False,PENINLAND.NS,08-FEB-1995
-PERMAGN,Permanent Magnets Limited,Unclassified,INE418E01018,False,False,False,PERMAGN.NS,17-AUG-2026
 PERNIASPOP,Purple Style Labs Limited,Unclassified,INE0I1B01016,False,False,False,PERNIASPOP.NS,07-SEP-2026
 PERSISTENT,Persistent Systems Ltd.,Information Technology,INE262H01021,True,True,False,PERSISTENT.NS,
 PETRONET,Petronet LNG Ltd.,Oil Gas & Consumable Fuels,INE347G01014,True,True,False,PETRONET.NS,
@@ -2096,7 +2096,6 @@ SUDEEPPHRM,Sudeep Pharma Ltd.,Chemicals,INE0QPI01025,False,True,True,SUDEEPPHRM.
 SUKHJITS,Sukhjit Starch & Chemicals Limited,Unclassified,INE450E01029,False,False,False,SUKHJITS.NS,07-NOV-2022
 SULA,Sula Vineyards Limited,Unclassified,INE142Q01026,False,False,False,SULA.NS,22-DEC-2022
 SUMEDHA,Sumedha Fiscal Services Limited,Unclassified,INE886B01012,False,False,False,SUMEDHA.NS,17-AUG-2026
-SUMEETINDS,Sumeet Industries Limited,Unclassified,INE235C01036,False,False,False,SUMEETINDS.NS,10-DEC-2010
 SUMICHEM,Sumitomo Chemical India Ltd.,Chemicals,INE258G01013,True,True,False,SUMICHEM.NS,
 SUMIT,Sumit Woods Limited,Unclassified,INE748Z01013,False,False,False,SUMIT.NS,30-JUL-2019
 SUMMITSEC,Summit Securities Limited,Unclassified,INE519C01017,False,False,False,SUMMITSEC.NS,28-JAN-2011
