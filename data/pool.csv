@@ -166,6 +166,7 @@ ARCHIDPLY,Archidply Industries Limited,Unclassified,INE877I01016,False,False,Fal
 ARCHIES,Archies Limited,Unclassified,INE731A01020,False,False,False,ARCHIES.NS,02-SEP-1998
 ARCIL,Asset Reconstruction Company (India) Limited,Unclassified,INE148G01016,False,False,False,ARCIL.NS,17-SEP-2026
 ARCL,ARCL Organics Limited,Unclassified,INE372M01010,False,False,False,ARCL.NS,17-AUG-2026
+ARCOTECH,Arcotech Limited,Unclassified,INE574I01035,False,False,False,ARCOTECH.NS,16-APR-2014
 ARDEE,Ardee Industries Limited,Unclassified,INE0XNF01022,False,False,False,ARDEE.NS,12-AUG-2026
 ARE&M,Amara Raja Energy & Mobility Ltd.,Automobile and Auto Components,INE885A01032,True,True,False,ARE&M.NS,
 ARFIN,Arfin India Limited,Unclassified,INE784R01023,False,False,False,ARFIN.NS,22-JUL-2025
@@ -372,7 +373,7 @@ BOROLTD,Borosil Limited,Unclassified,INE02PY01013,False,False,False,BOROLTD.NS,2
 BORORENEW,Borosil Renewables Ltd.,Capital Goods,INE666D01022,False,True,True,BORORENEW.NS,
 BOROSCI,Borosil Scientific Limited,Unclassified,INE02L001032,False,False,False,BOROSCI.NS,07-JUN-2024
 BOSCH-HCIL,BOSCH HOME COMFORT INDIA LIMITED,Unclassified,INE782A01015,False,False,False,BOSCH-HCIL.NS,03-JAN-2000
-BOSCHLTD,Bosch Ltd.,Automobile and Auto Components,INE323A01026,True,True,False,BOSCHLTD.NS,
+BOSCHLTD,Bosch Ltd.,Automobile and Auto Components,INE323A01034,True,True,False,BOSCHLTD.NS,
 BPCL,Bharat Petroleum Corporation Ltd.,Oil Gas & Consumable Fuels,INE029A01011,True,True,False,BPCL.NS,
 BPL,BPL Limited,Unclassified,INE110A01019,False,False,False,BPL.NS,14-JUN-1995
 BPLPHARMA,Bharat Parenterals Limited,Unclassified,INE365Y01019,False,False,False,BPLPHARMA.NS,17-AUG-2026
@@ -573,7 +574,6 @@ DIFFNKG,Diffusion Engineers Limited,Unclassified,INE184O01015,False,False,False,
 DIGIDRIVE,Digidrive Distributors Limited,Unclassified,INE0PSC01024,False,False,False,DIGIDRIVE.NS,10-JAN-2024
 DIGISPICE,DiGiSPICE Technologies Limited,Unclassified,INE927C01020,False,False,False,DIGISPICE.NS,27-MAY-2008
 DIGITIDE,Digitide Solutions Limited,Unclassified,INE0U4701011,False,False,False,DIGITIDE.NS,11-JUN-2025
-DIGJAMLMTD,Digjam Limited,Unclassified,INE731U01028,False,False,False,DIGJAMLMTD.NS,18-OCT-2021
 DISAQ,Disa India Limited,Unclassified,INE131C01011,False,False,False,DISAQ.NS,20-APR-2026
 DISHTV,Dish TV India Limited,Unclassified,INE836F01026,False,False,False,DISHTV.NS,18-APR-2007
 DIVGIITTS,Divgi Torqtransfer Systems Limited,Unclassified,INE753U01022,False,False,False,DIVGIITTS.NS,14-MAR-2023
@@ -1320,7 +1320,6 @@ MALUPAPER,Malu Paper Mills Limited,Unclassified,INE383H01017,False,False,False,M
 MAMATA,Mamata Machinery Limited,Unclassified,INE0TO701015,False,False,False,MAMATA.NS,27-DEC-2024
 MANAKALUCO,Manaksia Aluminium Company Limited,Unclassified,INE859Q01017,False,False,False,MANAKALUCO.NS,30-MAR-2015
 MANAKCOAT,Manaksia Coated Metals & Industries Limited,Unclassified,INE830Q01018,False,False,False,MANAKCOAT.NS,30-MAR-2015
-MANAKSIA,Manaksia Limited,Unclassified,INE015D01022,False,False,False,MANAKSIA.NS,08-JAN-2008
 MANAKSTEEL,Manaksia Steels Limited,Unclassified,INE824Q01011,False,False,False,MANAKSTEEL.NS,30-MAR-2015
 MANALIPETC,Manali Petrochemicals Limited,Unclassified,INE201A01024,False,False,False,MANALIPETC.NS,06-DEC-2006
 MANAPPURAM,Manappuram Finance Ltd.,Financial Services,INE522D01027,True,True,False,MANAPPURAM.NS,
@@ -1423,6 +1422,7 @@ MOMSBELIEF,Rays of Belief Limited,Unclassified,INE1FCO01014,False,False,False,MO
 MONARCH,Monarch Networth Capital Limited,Unclassified,INE903D01011,False,False,False,MONARCH.NS,06-JAN-2022
 MONEYBOXX,Moneyboxx Finance Limited,Unclassified,INE296Q01012,False,False,False,MONEYBOXX.NS,15-OCT-2025
 MONEYVIEW,Moneyview Limited,Unclassified,INE0PTN01011,False,False,False,MONEYVIEW.NS,01-OCT-2026
+MONOMARK,Monomark Engineering (India) Limited,Unclassified,INE1WHW01011,False,False,False,MONOMARK.NS,09-DEC-2026
 MONTECARLO,Monte Carlo Fashions Limited,Unclassified,INE950M01013,False,False,False,MONTECARLO.NS,19-DEC-2014
 MOSCHIP,Moschip Technologies Limited,Unclassified,INE935B01025,False,False,False,MOSCHIP.NS,05-FEB-2025
 MOTHERSON,Samvardhana Motherson International Ltd.,Automobile and Auto Components,INE775A01035,True,True,False,MOTHERSON.NS,
@@ -1997,6 +1997,7 @@ SIKKO,Sikko Industries Limited,Unclassified,INE112X01025,False,False,False,SIKKO
 SIL,Standard Industries Limited,Unclassified,INE173A01025,False,False,False,SIL.NS,27-JAN-2004
 SILGO,Silgo Retail Limited,Unclassified,INE01II01013,False,False,False,SILGO.NS,03-MAR-2021
 SILINV,SIL Investments Limited,Unclassified,INE923A01015,False,False,False,SILINV.NS,22-MAY-1996
+SILLVERTON,Sillverton Industries Limited,Unclassified,INE1C2101020,False,False,False,SILLVERTON.NS,23-DEC-2026
 SILVERTUC,Silver Touch Technologies Limited,Unclassified,INE625X01026,False,False,False,SILVERTUC.NS,12-MAY-2022
 SIMPLEXINF,Simplex Infrastructures Limited,Unclassified,INE059B01024,False,False,False,SIMPLEXINF.NS,09-MAR-2004
 SIMPLXREA,Simplex Realty Limited,Unclassified,INE167H01014,False,False,False,SIMPLXREA.NS,17-AUG-2026
@@ -2135,6 +2136,7 @@ SUVEN,Suven Life Sciences Ltd.,Healthcare,INE495B01038,False,True,True,SUVEN.NS,
 SUVIDHAA,Suvidhaa Infoserve Limited,Unclassified,INE018401013,False,False,False,SUVIDHAA.NS,31-MAR-2021
 SUYOG,Suyog Telematics Limited,Unclassified,INE442P01014,False,False,False,SUYOG.NS,20-AUG-2024
 SUZLON,Suzlon Energy Ltd.,Capital Goods,INE040H01021,True,True,False,SUZLON.NS,
+SVATANTRA,Svatantra Microfin Limited,Unclassified,INE00MX01016,False,False,False,SVATANTRA.NS,23-DEC-2026
 SVGLOBAL,S V Global Mill Limited,Unclassified,INE159L01013,False,False,False,SVGLOBAL.NS,17-AUG-2026
 SVLL,Shree Vasu Logistics Limited,Unclassified,INE00CE01017,False,False,False,SVLL.NS,21-APR-2023
 SVPGLOB,SVP GLOBAL TEXTILES LIMITED,Unclassified,INE308E01029,False,False,False,SVPGLOB.NS,14-JUL-2021
