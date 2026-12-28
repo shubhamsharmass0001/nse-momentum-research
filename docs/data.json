@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25",
+ "generated": "2026-12-28",
  "config": {
   "rules": {
    "lookbacks": [
@@ -33,7 +33,7 @@
    "shares_start": "2009-06-01",
    "start": "2011-01-01",
    "oos_start": "2019-01-01",
-   "end": "2026-12-25",
+   "end": "2026-12-28",
    "n_random_portfolios": 200,
    "n_random_split": 60,
    "seed": 20260905
@@ -46,10 +46,10 @@
   }
  },
  "data_coverage": {
-  "pool_symbols": 2465,
-  "priced_symbols": 2031,
-  "shares_symbols": 2030,
-  "mcap_symbols": 2030,
+  "pool_symbols": 2476,
+  "priced_symbols": 2040,
+  "shares_symbols": 2039,
+  "mcap_symbols": 2039,
   "price_first": "2009-06-01",
   "price_last": "2026-12-24"
  },
