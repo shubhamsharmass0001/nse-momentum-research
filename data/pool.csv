@@ -570,7 +570,7 @@ DHANBANK,Dhanlaxmi Bank Limited,Unclassified,INE680A01011,False,False,False,DHAN
 DHANUKA,Dhanuka Agritech Limited,Unclassified,INE435G01025,False,False,False,DHANUKA.NS,29-JUN-2011
 DHARMAJ,Dharmaj Crop Guard Limited,Unclassified,INE00OQ01016,False,False,False,DHARMAJ.NS,08-DEC-2022
 DHATRE,Dhatre Udyog Limited,Unclassified,INE715T01031,False,False,False,DHATRE.NS,17-AUG-2026
-DHOOTTRANS,Dhoot Transmission Limited,Unclassified,INE01NH01023,False,False,False,DHOOTTRANS.NS,17-AUG-2026
+DHOOTTRANS,Dhoot Transmission Ltd.,Automobile and Auto Components,INE01NH01023,True,True,False,DHOOTTRANS.NS,
 DHRUV,Dhruv Consultancy Services Limited,Unclassified,INE506Z01015,False,False,False,DHRUV.NS,25-NOV-2021
 DHUNINV,Dhunseri Investments Limited,Unclassified,INE320L01011,False,False,False,DHUNINV.NS,18-MAR-2011
 DIACABS,Diamond Power Infrastructure Ltd.,Capital Goods,INE989C01038,False,True,True,DIACABS.NS,
@@ -891,7 +891,7 @@ HDFIRE,HD Fire Protect Limited,Unclassified,INE18AK01028,False,False,False,HDFIR
 HEADSUP,Heads UP Ventures Limited,Unclassified,INE759V01019,False,False,False,HEADSUP.NS,14-DEC-2016
 HEALTHX,Health X Platform Limited,Unclassified,INE019J01013,False,False,False,HEALTHX.NS,05-OCT-2010
 HECPROJECT,HEC Infra Projects Limited,Unclassified,INE558R01013,False,False,False,HECPROJECT.NS,30-DEC-2021
-HEGAM,HEG Advanced Materials Ltd.,Capital Goods,INE545A01024,True,True,False,HEGAM.NS,
+HEGAM,HEG Advanced Materials Limited,Unclassified,INE545A01024,False,False,False,HEGAM.NS,10-MAY-1995
 HEGRAPHITE,HEG Limited,Unclassified,INE0Y9J01020,False,False,False,HEGRAPHITE.NS,27-NOV-2026
 HEIDELBERG,HeidelbergCement India Limited,Unclassified,INE578A01017,False,False,False,HEIDELBERG.NS,15-MAR-1995
 HEMIPROP,Hemisphere Properties India Limited,Unclassified,INE0AJG01018,False,False,False,HEMIPROP.NS,22-OCT-2020
@@ -985,7 +985,7 @@ INDBANK,Indbank Merchant Banking Services Limited,Unclassified,INE841B01017,Fals
 INDGN,Indegene Ltd.,Healthcare,INE065X01017,False,True,True,INDGN.NS,
 INDHOTEL,Indian Hotels Co. Ltd.,Consumer Services,INE053A01029,True,True,False,INDHOTEL.NS,
 INDIACEM,India Cements Ltd.,Construction Materials,INE383A01012,True,True,False,INDIACEM.NS,
-INDIAGLYCO,India Glycols Ltd.,Fast Moving Consumer Goods,INE560A01023,False,True,True,INDIAGLYCO.NS,
+INDIAGLYCO,India Glycols Limited,Unclassified,INE560A01023,False,False,False,INDIAGLYCO.NS,01-JUL-2005
 INDIAMART,Indiamart Intermesh Ltd.,Consumer Services,INE933S01016,True,True,False,INDIAMART.NS,
 INDIANB,Indian Bank,Financial Services,INE562A01011,True,True,False,INDIANB.NS,
 INDIANCARD,Indian Card Clothing Company Limited,Unclassified,INE061A01014,False,False,False,INDIANCARD.NS,08-JAN-1997
@@ -1380,6 +1380,7 @@ MEDICO,Medico Remedies Limited,Unclassified,INE630Y01024,False,False,False,MEDIC
 MEDPLUS,Medplus Health Services Ltd.,Consumer Services,INE804L01022,False,True,True,MEDPLUS.NS,
 MEESHO,Meesho Ltd.,Consumer Services,INE0VDM01015,True,True,False,MEESHO.NS,
 MEGASTAR,Megastar Foods Limited,Unclassified,INE00EM01016,False,False,False,MEGASTAR.NS,16-FEB-2022
+MEHTAHITEC,Mehta Hitech Industries Limited,Unclassified,INE1FZX01016,False,False,False,MEHTAHITEC.NS,15-DEC-2026
 MEIL,Mangal Electrical Industries Limited,Unclassified,INE0PKD01011,False,False,False,MEIL.NS,28-AUG-2025
 MENNPIS,Menon Pistons Limited,Unclassified,INE650G01029,False,False,False,MENNPIS.NS,20-APR-2026
 MENONBE,Menon Bearings Limited,Unclassified,INE071D01033,False,False,False,MENONBE.NS,09-MAR-2015
@@ -1398,7 +1399,7 @@ MICEL,MIC Electronics Limited,Unclassified,INE287C01037,False,False,False,MICEL.
 MIDHANI,Mishra Dhatu Nigam Ltd.,Capital Goods,INE099Z01011,False,True,True,MIDHANI.NS,
 MIIL,Meghna Infracon Infrastructure Limited,Unclassified,INE898Q01015,False,False,False,MIIL.NS,17-AUG-2026
 MILEGEARS,Milestone Gears Limited,Unclassified,INE1V5E01021,False,False,False,MILEGEARS.NS,15-DEC-2026
-MILKYMIST,Milky Mist Dairy Food Limited,Unclassified,INE00IT01020,False,False,False,MILKYMIST.NS,18-AUG-2026
+MILKYMIST,Milky Mist Dairy Food Ltd.,Fast Moving Consumer Goods,INE00IT01020,False,True,True,MILKYMIST.NS,
 MINALIND,Minal Industries Limited,Unclassified,INE097E01028,False,False,False,MINALIND.NS,17-AUG-2026
 MINDACORP,Minda Corporation Ltd.,Automobile and Auto Components,INE842C01021,True,True,False,MINDACORP.NS,
 MINDTECK,Mindteck (India) Limited,Unclassified,INE110B01017,False,False,False,MINDTECK.NS,02-AUG-2016
@@ -1859,7 +1860,6 @@ SAGCEM,Sagar Cements Limited,Unclassified,INE229C01021,False,False,False,SAGCEM.
 SAGILITY,Sagility Ltd.,Information Technology,INE0W2G01015,True,True,False,SAGILITY.NS,
 SAHLIBHFI,Shalibhadra Finance Limited,Unclassified,INE861D01011,False,False,False,SAHLIBHFI.NS,10-APR-2026
 SAHYADRI,Sahyadri Industries Limited,Unclassified,INE280H01015,False,False,False,SAHYADRI.NS,06-APR-2023
-SAICAPI,Sai Capital Limited,Unclassified,INE531X01018,False,False,False,SAICAPI.NS,17-AUG-2026
 SAIL,Steel Authority of India Ltd.,Metals & Mining,INE114A01011,True,True,False,SAIL.NS,
 SAILIFE,Sai Life Sciences Ltd.,Healthcare,INE570L01029,True,True,False,SAILIFE.NS,
 SAIPARENT,Sai Parenterals Limited,Unclassified,INE0H9F01037,False,False,False,SAIPARENT.NS,02-APR-2026
@@ -1915,6 +1915,7 @@ SCILAL,Shipping Corporation of India Land and Assets Limited,Unclassified,INE0PB
 SCODATUBES,Scoda Tubes Limited,Unclassified,INE090501011,False,False,False,SCODATUBES.NS,04-JUN-2025
 SCPL,Sheetal Cool Products Limited,Unclassified,INE501Y01019,False,False,False,SCPL.NS,22-NOV-2022
 SDBL,Som Distilleries & Breweries Limited,Unclassified,INE480C01038,False,False,False,SDBL.NS,18-MAR-2014
+SDE,Sagar Defence Engineering Limited,Unclassified,INE0H1W01021,False,False,False,SDE.NS,30-DEC-2026
 SEAMECLTD,Seamec Limited,Unclassified,INE497B01018,False,False,False,SEAMECLTD.NS,28-JUN-1995
 SECMARK,SecMark Consultancy Limited,Unclassified,INE0BTM01013,False,False,False,SECMARK.NS,16-OCT-2023
 SECURKLOUD,SECUREKLOUD TECHNOLOGIES LIMITED,Unclassified,INE650K01021,False,False,False,SECURKLOUD.NS,29-JAN-2014
@@ -2124,6 +2125,7 @@ SUNTV,Sun TV Network Ltd.,Media Entertainment & Publication,INE424H01027,True,Tr
 SUPERHOUSE,Superhouse Limited,Unclassified,INE712B01010,False,False,False,SUPERHOUSE.NS,26-SEP-2014
 SUPERSPIN,Super Spinning Mills Limited,Unclassified,INE662A01027,False,False,False,SUPERSPIN.NS,08-JUL-2004
 SUPRAJIT,Suprajit Engineering Limited,Unclassified,INE399C01030,False,False,False,SUPRAJIT.NS,18-FEB-2005
+SUPREET,Supreet Chemicals Limited,Unclassified,INE0LDS01021,False,False,False,SUPREET.NS,30-DEC-2026
 SUPREME,Supreme Holdings & Hospitality (India) Limited,Unclassified,INE822E01011,False,False,False,SUPREME.NS,03-FEB-2025
 SUPREMEIND,Supreme Industries Ltd.,Capital Goods,INE195A01028,True,True,False,SUPREMEIND.NS,
 SUPREMEINF,Supreme Infrastructure India Limited,Unclassified,INE550H01011,False,False,False,SUPREMEINF.NS,18-OCT-2007
@@ -2188,7 +2190,7 @@ TATVA,Tatva Chintan Pharma Chem Limited,Unclassified,INE0GK401011,False,False,Fa
 TBOTEK,TBO Tek Ltd.,Consumer Services,INE673O01025,True,True,False,TBOTEK.NS,
 TCC,TCC Concept Limited,Unclassified,INE887D01024,False,False,False,TCC.NS,25-FEB-2026
 TCI,Transport Corporation of India Limited,Unclassified,INE688A01022,False,False,False,TCI.NS,21-JAN-2002
-TCIEXP,TCI Express Limited,Unclassified,INE586V01016,False,False,False,TCIEXP.NS,15-DEC-2016
+TCIEXG,TCI Express Limited,Unclassified,INE586V01016,False,False,False,TCIEXG.NS,15-DEC-2016
 TCIFINANCE,TCI Finance Limited,Unclassified,INE911B01018,False,False,False,TCIFINANCE.NS,21-MAY-1997
 TCPLPACK,TCPL Packaging Limited,Unclassified,INE822C01015,False,False,False,TCPLPACK.NS,17-OCT-2017
 TCS,Tata Consultancy Services Ltd.,Information Technology,INE467B01029,True,True,False,TCS.NS,
@@ -2238,6 +2240,7 @@ TIRUMALCHM,Thirumalai Chemicals Limited,Unclassified,INE338A01024,False,False,Fa
 TIRUPATIFL,Tirupati Forge Limited,Unclassified,INE319Y01024,False,False,False,TIRUPATIFL.NS,04-AUG-2020
 TITAGARH,Titagarh Rail Systems Ltd.,Capital Goods,INE615H01020,True,True,False,TITAGARH.NS,
 TITAN,Titan Company Ltd.,Consumer Durables,INE280A01028,True,True,False,TITAN.NS,
+TITANSEC,Titan Securities Limited,Unclassified,INE090D01017,False,False,False,TITANSEC.NS,01-JAN-2027
 TMB,Tamilnad Mercantile Bank Ltd.,Financial Services,INE668A01016,False,True,True,TMB.NS,
 TMCINDIA,TMC Transformers (India) Limited,Unclassified,INE1EKW01013,False,False,False,TMCINDIA.NS,11-DEC-2026
 TMCV,Tata Motors Ltd.,Capital Goods,INE1TAE01010,True,True,False,TMCV.NS,
